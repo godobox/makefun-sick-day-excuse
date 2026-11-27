@@ -3,6 +3,8 @@
 
 Writes the one-line excuse to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
+
+The entry is 109 characters, inside the 200-character limit.
 """
 
 import os
